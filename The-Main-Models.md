@@ -10,4 +10,3 @@ The set consists of 5 models ( 4 main models ) and an auxiliary model
 4) French Verbs
 
 
-## The Auxilary Model (The Bank)
