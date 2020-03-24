@@ -4,5 +4,8 @@ This is an addon and a set of models (Templates) for Anki (For learning the Fren
 * [The Addon](https://github.com/ShoroukAziz/Anki-French-Delights/wiki/The-Bank-Addon)
 * [The Main Models](https://github.com/ShoroukAziz/Anki-French-Delights/wiki/The-Main-Models)
    * [French Adjective](https://github.com/ShoroukAziz/Anki-French-Delights/wiki/The-Main-Models#french-adjectives)
+   * [French Adverbs](https://github.com/ShoroukAziz/Anki-French-Delights/wiki/The-Main-Models#french-adverbs)
+   * [French Nouns](https://github.com/ShoroukAziz/Anki-French-Delights/wiki/The-Main-Models#french-nouns)
+   * [French Verbs](https://github.com/ShoroukAziz/Anki-French-Delights/wiki/The-Main-Models#french-verbs)
 * [The Bank Model](https://github.com/ShoroukAziz/Anki-French-Delights/wiki/The-Bank-Model)
 * [The menus and extra features](https://github.com/ShoroukAziz/Anki-French-Delights/wiki/The-Menus-and-Other-Features)
