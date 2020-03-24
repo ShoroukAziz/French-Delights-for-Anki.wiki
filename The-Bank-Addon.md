@@ -7,7 +7,7 @@ well, that wouldn't be a problem if every now and then the example I'm used to i
 
 # The Workflow
 in a nutshell:
-1. This addon will go through all the french examples you have ( in your [main models](https://github.com/ShoroukAziz/Anki-French-Delights/wiki/The-Bank-Model) and in your [sentence bank](https://github.com/ShoroukAziz/Anki-French-Delights/wiki/The-Main-Models)).
+1. This addon will go through all the french examples you have ( in your [main models](https://github.com/ShoroukAziz/Anki-French-Delights/wiki/The-Main-Models) and in your [sentence bank](https://github.com/ShoroukAziz/Anki-French-Delights/wiki/The-French-Sentence-Model)).
 2. Then, it'll create a sort of two columns table on the first column it'll list every single word it found in those examples and the other column will have the examples in which every word is mentioned
 3. Finally, it will go through all the notes in your main models search the table for each word in each model get the matched examples and adds them to your note. and choose a random example of those examples to be the main example of the note
 
