@@ -1,5 +1,5 @@
 # About
-When I first started creating a french deck for the top 1000 frequent french word I manually searched and added 1000 example sentences. It was an exhausting job but during doing it I realized that a sentence like **"La démocratie est un mauvais système, mais elle est le moins mauvais de tous les systèmes"** which I initially used for the word "mauvais" could also be used for words like ( démocratie, est, système, mais, elle, moins, de, tout). if only there was a way to go through the other notes containing those words and fill them with the same example!
+When I first started creating a french deck for the top 1000 frequent french word I manually searched and added 1000 example sentences. It was an exhausting job but during doing it I realized that a sentence like **"La démocratie est un mauvais système, mais elle est le moins mauvais de tous les systèmes"** which I initially used for the word "mauvais" could also be used for words like ( démocratie, est, système, mais, elle, moins, de, tous). if only there was a way to go through the other notes containing those words and fill them with the same example!
 That's when I first thought of creating this addon. I wanted to embrace my laziness!
  
 A few days later, Another problem arose. I noticed that sometimes I associate the whole phrase with the meaning of the world without even understanding anything of it I just remember how it sounds meaning I only know the world in that context! 
@@ -51,11 +51,11 @@ you can access each of them under the tools menu
 </p>
 
 ## Update bank and refresh examples
-use this option to collect examples from the main models and add them to the sentence bank. This is useful if you have lots of pre-existing notes with examples and you want to add them to the bank to be used in other notes too.
-after updating the bank model all the main notes will be updated too to include all the matching examples from the bank and one of those matching examples will be randomly assigned to each note ([the other examples collected will be added to the bank field in each note](https://github.com/ShoroukAziz/Anki-French-Delights/wiki/The-shared-fields)). 
+Use this option to collect examples from the main models and add them to the sentence bank. This is useful if you have lots of pre-existing notes with examples and you want to add them to the bank to be used in other notes too.
+After updating the bank model, all the main notes will be updated too. to include all the matching examples from the bank. And, one of those matching examples will be randomly assigned to each note. ([the other examples collected will be added to the bank field in each note](https://github.com/ShoroukAziz/Anki-French-Delights/wiki/The-shared-fields)). 
 
 **example**
-the picture to the left is the before (the note had only one example) after running the command the result is the picture on the right 34 examples containing the word "mort" was found and a random one of them was selected to be the main example
+The picture to the left is the before (the note had only one example). After running the command, the result is the picture on the right. 34 examples containing the word "mort" was found. And, a random one of them was selected to be the main example.
 <p align="center">
   <img src="https://raw.githubusercontent.com/ShoroukAziz/Anki-French-Delights/master/screenshots/wiki/Picture8.png" >  
 </p>
@@ -65,7 +65,7 @@ the picture to the left is the before (the note had only one example) after runn
 This is used to change the example field in your main models it'll pick a random example from the [bank field](https://github.com/ShoroukAziz/Anki-French-Delights/wiki/The-shared-fields) that has been previously populated by running the  **Update bank and refresh examples** option
 
 **example**
-the picture to the left is the before with a specific example the picture to the right after refreshing the examples with another example
+the picture to the left is the before with a specific example. the picture to the right after refreshing the examples with another example.
 <p align="center">
   <img src="https://raw.githubusercontent.com/ShoroukAziz/Anki-French-Delights/master/screenshots/wiki/Picture9.png" >  
 </p>
