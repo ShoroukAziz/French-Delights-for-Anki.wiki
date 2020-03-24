@@ -1,4 +1,4 @@
-The bank model is where all your french sentences exist. it's a pretty simple model with 3 fields only
+The French Sentence Model or the Bank is where all your french sentences exist. it's a pretty simple model with 3 fields only
 | Field| description| Example | mandatory|
 | ------------- |-------------| -----| -----|
 | french      | the French example |Quelle jolie robe, tu l’as achetée où? |Yes|
