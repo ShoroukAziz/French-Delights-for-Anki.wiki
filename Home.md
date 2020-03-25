@@ -3,7 +3,6 @@ Welcome to the Anki-French-Delights wiki!
 This is an addon and a set of models (Templates) for Anki (For learning the French language) with extra features and an interesting design. I've created a light version that only has the basic design elements to be reused with any other language too.
 
 ![image](https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/logo.png)
-
 > **Getting Started**
 * [Youtube Tutorial]()
 * [Download and Install](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/Download-and-Install)
@@ -18,6 +17,7 @@ This is an addon and a set of models (Templates) for Anki (For learning the Fren
 * [workflow](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:--workflow)
 * [use cases](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:--Use-Cases)
 * [configurations](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:--Configuration)
+* [Known Issues](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:-Known-Issues)
 
 ***
 
@@ -42,5 +42,7 @@ This is an addon and a set of models (Templates) for Anki (For learning the Fren
       * [Menu 3](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Features-:-Menu-3)
    * [The Search buttons](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Features-:-The-Search-buttons)
    * [Maturity state Indecator](Anki)
+***
 
+> **[Development](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/Development)**
 
