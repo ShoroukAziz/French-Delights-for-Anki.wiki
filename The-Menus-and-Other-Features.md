@@ -50,7 +50,7 @@ Since many English and French words have the same Latin roots, This makes it sup
 
 **examples**
 
-<p align=center">
+<p align=center>
 <img  width="200" height="250px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/identical.PNG"> <img  width="200" height="250px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/similar.PNG"> <img  width="200" height="250px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/similar2.PNG">
 </p>
 
@@ -80,4 +80,27 @@ This option works only when the note type is [french adjectives](https://github.
 
 <p align=center>
 <img  width="200" height="250px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/plural1.PNG"> <img  width="200" height="250px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/plural2.PNG"> <img  width="200" height="250px"  src="https://github.com/ShoroukAziz/French-Delights-for-Anki/blob/master/screenshots/wiki/plural3.PNG">
+</p>
+
+
+### None radio button
+will display the word plainly without any highlighting. 
+
+
+# The Search buttons
+you can search for the word in  collins, google, wikishinari and linguee right from the card
+<p align=center>
+<img src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/ezgif-6-1d59889d4693.gif">
+</p>
+
+
+
+# Maturity state
+If the word is new  (its interval is 0 days) you'll get one star 
+If it's a young word (its interval is from 1 day to 21 days ) you'll get two stars
+If it's a mature word (its interval is larger than 21 days) you'll get 3 stars!
+
+<p align=center>
+<img src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/new.PNG"> <img src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/young.PNG"> <img src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/mature.PNG">
+
 </p>
