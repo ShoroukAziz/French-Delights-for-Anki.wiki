@@ -4,8 +4,8 @@
 | -------------| ------------- | ------------- |------------- |------------- |
 |1| Note ID  | auto-generated field through the  [Add note id](https://ankiweb.net/shared/info/1672832404) addon| 73782445724 |yes
 |2| word  | the french word |froid | yes |
-|3| translation  | the English translation of the word - could have multiple translations separated by a space +any separator | cold | Yes only if the word has douple meaning otherwise No  |
-|4| type  | the part of speech of the world check each model to know the allowed types  | adjective | Yes if you want the background color to change  |
+|3| translation  | the English translation of the word - could have multiple translations separated by a space +any separator | cold | Yes only if the word has double meaning otherwise No  |
+|4| type  | the part of speech of the world check [the type field page](todo) to know how to fill it correctly | adjective | Yes if you want the background color to change  |
 |5| picture  | Content Cell |  | No |
 |6| sound  | the audio file for the french word  | [sound:froid.mp3] | No |
 |7| french example  | an example containing the french word | Mes doigts sont tellement engourdis par le froid que je n’arrive pas à jouer du piano. | No (if you have a good [bank](toadd) ) |
