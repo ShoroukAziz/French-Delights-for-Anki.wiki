@@ -74,3 +74,7 @@ the picture to the left is the before with a specific example. the picture to th
 
 ## Refresh verbs 
 This is  **a still in development**  option to find examples from the bank model that contains verbs conjugations to populate the [verbs conjugations examples fields](https://github.com/ShoroukAziz/Anki-French-Delights/wiki/The-Main-Models) 
+
+
+# Configuration
+TODO
