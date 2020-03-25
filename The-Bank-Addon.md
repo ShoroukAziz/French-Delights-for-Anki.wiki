@@ -9,3 +9,4 @@ well, that wouldn't be a problem if every now and then the example I'm used to i
 * [workflow](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:--workflow)
 * [use cases](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:--Use-Cases)
 * [configurations](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:--Configuration)
+* [Known Issues](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:-Known-Issues)
