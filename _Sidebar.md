@@ -17,11 +17,11 @@
 * [French Sentence Model]()
 * [The Main Models]()
    * [The cards]()
-   * [The shared fields]()
-      * [The type field]()
-   * [the french adjectives model]()
-   * [the french nouns model]()
-   * [the french verbs model]()
+   * [Shared fields]()
+      * [Type field]()
+   * [French adjectives model]()
+   * [French nouns model]()
+   * [French verbs model]()
 
 ***
 
