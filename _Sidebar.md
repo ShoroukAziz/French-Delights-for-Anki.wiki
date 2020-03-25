@@ -6,10 +6,10 @@
 
 ***
 
-> **[The Bank Addon]()**
-* [workflow]()
-* [use cases]()
-* [configurations]()
+> **[The Bank Addon](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon)**
+* [workflow](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:--workflow)
+* [use cases](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:--Use-Cases)
+* [configurations](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:--Configuration)
 
 ***
 
