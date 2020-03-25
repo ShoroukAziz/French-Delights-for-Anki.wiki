@@ -50,7 +50,7 @@ Since many English and French words have the same Latin roots, This makes it sup
 
 **examples**
 
-<img  width="310px" height="350px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/identical.PNG"> <img  width="310px" height="350px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/similar.PNG"> <img  width="321px" height="350px"  src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/similar2.PNG">
+<img  width="300px" height="350px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/identical.PNG"> <img  width="300px" height="350px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/similar.PNG"> <img  width="300px" height="350px"  src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/similar2.PNG">
 
 ### spelling radio button
 When selected your own highlighting of the word (the word as it's in the word field with your HTML edits) will be shown. some times I need to divide a word into syllables in order to remember its pronunciation better that's what this option is for.
@@ -76,4 +76,4 @@ This option works only when the note type is [french adjectives](https://github.
 
 **examples**
 
-<img  width="310px" height="350px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/plural1.PNG"> <img  width="310px" height="350px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/plural2.PNG"> <img  width="310px" height="350px"  src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/plural3.PNG">
+<img  width="300px" height="350px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/plural1.PNG"> <img  width="300px" height="350px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/plural2.PNG"> <img  width="300px" height="350px"  src="https://github.com/ShoroukAziz/French-Delights-for-Anki/blob/master/screenshots/wiki/plural3.PNG">
