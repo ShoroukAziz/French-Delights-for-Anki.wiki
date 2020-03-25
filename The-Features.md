@@ -1,6 +1,7 @@
 TODO
 
 > **Content**
+   * [Verb Conjugations](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Features-:-verb-Conjugations)
    * The Menus
       * [Menu 1](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Features-:-Menu1)
       * [Menu 2](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Features-:-Menu2)
