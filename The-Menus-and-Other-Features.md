@@ -76,4 +76,4 @@ This option works only when the note type is [french adjectives](https://github.
 
 **examples**
 
-<img  width="300px" height="350px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/plural1.PNG"> <img  width="300px" height="350px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/plural2.PNG"> <img  width="300px" height="350px"  src="https://github.com/ShoroukAziz/French-Delights-for-Anki/blob/master/screenshots/wiki/plural3.PNG">
+<img  width="270" height="320px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/plural1.PNG"> <img  width="270" height="320px" src="https://raw.githubusercontent.com/ShoroukAziz/French-Delights-for-Anki/master/screenshots/wiki/plural2.PNG"> <img  width="270" height="320px"  src="https://github.com/ShoroukAziz/French-Delights-for-Anki/blob/master/screenshots/wiki/plural3.PNG">
