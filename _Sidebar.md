@@ -20,6 +20,7 @@
    * [Shared fields]()
       * [Type field]()
    * [French adjectives model]()
+   * [French verbs model]()
    * [French nouns model]()
    * [French verbs model]()
 
