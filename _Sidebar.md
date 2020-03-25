@@ -2,7 +2,7 @@
 * [youtube tutorial]()
 * [download and install]()
 * [reddit]()
-* [Shorouk's blog]()
+* [Shorouk's blog](http://blog.shorouk.xyz/)
 
 ***
 
@@ -13,26 +13,26 @@
 
 ***
 
-> **[The Models]()**
+> **[The Models](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Models)**
 * [French Sentence Model](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-French-Sentence-Model)
 * [The Main Models](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Main-Models/)
    * [The cards](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Main-Models-:-The-Cards)
    * [Shared fields](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-shared-fields)
       * [Type field](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Type-Field)
-   * [French adjectives ]()
-   * [French verbs](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Main-Models-:-French-Adjectives)
+   * [French adjectives ](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Main-Models-:-French-Adjectives)
    * [French Adverbs model](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Main-Models-:-French-Adverbs)
    * [French nouns](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Main-Models-:-French-Nouns)
    * [French verbs](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Main-Models-:-French-Verbs)
 
 ***
 
-> **[The Features]()**
+> **[The Features](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Features/)**
+   * [Verb Conjugations](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Features-:-verb-Conjugations)
    * The Menus
-      * [Menu 1]()
-      * [Menu 2]()
-      * [Menu 3]()
-   * [The Search buttons]()
-   * [Maturity state Indecator]()
+      * [Menu 1](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Features-:-Menu1)
+      * [Menu 2](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Features-:-Menu2)
+      * [Menu 3](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Features-:-Menu-3)
+   * [The Search buttons](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Features-:-The-Search-buttons)
+   * [Maturity state Indecator](Anki)
 
 
