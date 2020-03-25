@@ -1,9 +1,11 @@
 > **Getting Started**
-* [youtube tutorial]()
-* [download and install]()
-* [reddit]()
+* [Youtube Tutorial]()
+* [Download and Install](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/Download-and-Install)
+* [Reddit]()
 * [Shorouk's blog](http://blog.shorouk.xyz/)
 
+***
+> **[The light Version](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Light-Version)**
 ***
 
 > **[The Bank Addon](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon)**
