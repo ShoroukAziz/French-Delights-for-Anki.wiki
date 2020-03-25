@@ -37,5 +37,7 @@
       * [Menu 3](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Features-:-Menu-3)
    * [The Search buttons](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Features-:-The-Search-buttons)
    * [Maturity state Indecator](Anki)
+***
 
+> **[Development](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/Development)**
 
