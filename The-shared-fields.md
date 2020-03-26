@@ -7,7 +7,7 @@
 |3| type  | the part of speech of the world check [the type field page](todo) to know how to fill it correctly | adjective | Yes if you want the background color to change  |
 |4| picture  | Content Cell |  | No |
 |5| sound  | the audio file for the french word  | [sound:froid.mp3] | No |
-|6| french example  | an example containing the french word | Mes doigts sont tellement engourdis par le froid que je n’arrive pas à jouer du piano. | No (if you have a good [bank](toadd) ) |
+|6| french example  | an example containing the french word | Mes doigts sont tellement engourdis par le froid que je n’arrive pas à jouer du piano. | No (if you have a good [bank](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-French-Sentence-Model) ) |
 |7| english example| a translation of the french example |My fingers are so numb with cold that I can’t play the piano.  | No |
 |8| exSound  | the audio file for the french example| [sound:tatoeba_fra_333879.mp3] | No |
 |9| IPA  | the french word written in international phonetic alphabet | [fʀwa] | No |
