@@ -4,7 +4,7 @@
 | -------------| ------------- | ------------- |------------- |------------- |
 |1| word  | the french word |froid | yes |
 |2| translation  | the English translation of the word - could have multiple translations separated by a space +any separator | cold | Yes only if the word has double meaning otherwise No  |
-|3| type  | the part of speech of the world check [the type field page](todo) to know how to fill it correctly | adjective | Yes if you want the background color to change  |
+|3| type  | the part of speech of the world check [the type field page](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Type-Field) to know how to fill it correctly | adjective | Yes if you want the background color to change  |
 |4| picture  | Content Cell |  | No |
 |5| sound  | the audio file for the french word  | [sound:froid.mp3] | No |
 |6| french example  | an example containing the french word | Mes doigts sont tellement engourdis par le froid que je n’arrive pas à jouer du piano. | No (if you have a good [bank](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-French-Sentence-Model) ) |
