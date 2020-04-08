@@ -13,14 +13,6 @@ This is an addon and a set of models (Templates) for Anki (For learning the Fren
 > **[The light Version](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Light-Version)**
 ***
 
-> **[The Bank Addon](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon)**
-* [workflow](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:--workflow)
-* [use cases](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:--Use-Cases)
-* [configurations](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:--Configuration)
-* [Known Issues](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Bank-Addon-:-Known-Issues)
-
-***
-
 > **[The Models](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Models)**
 * [French Sentence Model](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-French-Sentence-Model)
 * [The Main Models](https://github.com/ShoroukAziz/French-Delights-for-Anki/wiki/The-Main-Models/)
